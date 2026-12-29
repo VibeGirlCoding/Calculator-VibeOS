@@ -1,0 +1,10 @@
+{
+  "id": "calculator",
+  "name": "Calculator",
+  "category": "Utilities",
+  "version": "1.0.0",
+  "summary": "A simple calculator",
+  "icon": "C",
+  "apiVersion": 1,
+  "entry": "main.lua"
+}
